@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase Admin Panel</title>
+
+    <link rel="stylesheet" href="style/admin.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <h1>ShopEase Admin Panel</h1>
+
+        <a href="index.html" class="back-btn">
+            Back to Shop
+        </a>
+
+    </header>
+
+    <main class="container">
+
+        <!-- Product Form -->
+
+        <section class="product-form">
+
+            <h2 id="form-title">Add Product</h2>
+
+            <form id="product-form">
+
+                <input type="text" id="title" placeholder="Product Name" required>
+
+                <input type="number" id="price" step="0.01" min="0.01" placeholder="Enter price" required>
+
+                <input type="text" id="category" placeholder="Category" required>
+
+                <input type="text" id="image" placeholder="Image URL" required>
+
+                <textarea id="description" placeholder="Product Description" rows="4"></textarea>
+
+                <button type="submit" id="submit-btn">
+                    Add Product
+                </button>
+                <button type="button" id="cancel-btn" class="cancel-btn" style="display:none;">
+                    Cancel
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Product List -->
+
+        <section class="products-section">
+
+            <h2>All Products</h2>
+
+            <div class="admin-products JS-admin-products">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="scripts/data/admin.js"></script>
+
+</body>
+
+</html>
